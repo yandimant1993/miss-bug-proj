@@ -1,0 +1,37 @@
+[
+    {
+        "_id": "bug001",
+        "title": "Login button unresponsive",
+        "description": "Clicking the login button doesn't trigger any action in the UI",
+        "severity": 2,
+        "createdAt": 1625123456789
+    },
+    {
+        "_id": "bug002",
+        "title": "Form validation skips email",
+        "description": "User can submit form without entering a valid email",
+        "severity": 3,
+        "createdAt": 1659182736450
+    },
+    {
+        "_id": "bug003",
+        "title": "Crash on uploading image",
+        "description": "App crashes when uploading a PNG image larger than 5MB",
+        "severity": 1,
+        "createdAt": 1678345234123
+    },
+    {
+        "_id": "bug004",
+        "title": "Missing translations in French locale",
+        "description": "Several UI labels show as 'undefined' in French",
+        "severity": 4,
+        "createdAt": 1596738493011
+    },
+    {
+        "_id": "bug005",
+        "title": "Dark mode doesn't apply on reload",
+        "description": "Dark mode toggles visually but resets to light on page refresh",
+        "severity": 3,
+        "createdAt": 1712457890123
+    }
+]
